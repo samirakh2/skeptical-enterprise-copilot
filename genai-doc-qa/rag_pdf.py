@@ -1,10 +1,14 @@
+import os
+import argparse
+from openai import OpenAI
+
 from core.loader import load_pdf_pages
 from core.chunker import build_chunks
 from core.embedder import embed_texts
 from core.store import get_collection, upsert_chunks
 from core.retriever import retrieve_top_k
-from core.reasoner import make_prompt, answer_question
-
+from core.reasoner import make_prompt
+#, answer_question
 
 
 def main():
