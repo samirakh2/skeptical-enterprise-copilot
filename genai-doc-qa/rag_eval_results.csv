@@ -1,0 +1,7 @@
+question,expected_answer,answer,retrieval_hit,answer_correct,citation_valid
+What is the main topic of the document?,animal facts,"The main topic of the document is animals from different regions around the world, highlighting their characteristics, significance, and interactions with humans.
+
+Citations: [p1-c0], [p1-c1], [p2-c0], [p3-c0]",False,False,False
+What animal is mentioned in the document?,elephant,"The animals mentioned in the document include monkey, panda bear, yak, Bengal tiger, cow, elephant, bird of paradise, Komodo dragon, orangutan, Asiatic cheetah, Iranian horse, Persian ibex, giant clam, kangaroo, koala, and saltwater crocodile.
+
+Citations: [p1-c1], [p2-c0], [p2-c1], [p3-c0], [p1-c0]",True,True,True

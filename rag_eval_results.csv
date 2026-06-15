@@ -1,0 +1,37 @@
+question,expected_answer,answer,retrieval_hit,answer_correct,citation_valid
+What is the main topic of the document?,animals,"The main topic of the document is an overview of various animals found in different regions of the world, highlighting their unique characteristics and their relationships with humans.
+
+Citations: [p1-c0], [p1-c1], [p2-c0], [p3-c0]",True,True,True
+What animal is mentioned in the document?,elephant,"The animals mentioned in the document include monkey, panda bear, yak, Bengal tiger, cow, elephant, bird of paradise, Komodo dragon, orangutan, Asiatic cheetah, Iranian horse, Persian ibex, giant clam, kangaroo, koala, and saltwater crocodile.
+
+Citations: [p1-c0], [p1-c1], [p2-c0], [p2-c1], [p3-c0]",True,True,True
+Where do yaks live?,Himalayan Mountains,"Yaks live high up in the Himalayan Mountains.
+
+Citations: [p2-c0]",True,True,True
+What is the Bengal Tiger?,weighs 500 pounds,"The Bengal Tiger is a large tiger species found in India. Fewer than 200 Bengal Tigers are left in the wild. The average Bengal Tiger weighs about 500 pounds. It is the national animal of India.
+
+Citations: [p2-c0]",True,False,True
+How fast can an Asiatic Cheetah run?,75 miles per hour,"The Asiatic Cheetah can run 75 miles per hour.
+
+Citations: [p3-c0]",True,True,True
+What is unique about kangaroos?,hops on two legs,"Kangaroos are unique because they are the only large animals that hop on two legs. Early explorers described them as having a head like a deer, hopping like a frog, but standing upright like humans. Kangaroos are also unique to Australia.
+
+Citations: [p1-c0]",True,False,True
+What do panda bears eat?,bamboo,"Panda bears eat bamboo and very little else.
+
+Citations: [p1-c1]",True,True,True
+How big is the Giant Clam?,four feet,"The Giant Clam averages about four feet in size.
+
+Citations: [p1-c0]",True,True,True
+What is the national animal of India?,Bengal tiger,"The national animal of India is the Bengal Tiger.
+
+Citations: [p2-c0]",True,True,True
+How many Asiatic Cheetahs are left on earth?,fewer than 100,"There are fewer than 100 Asiatic Cheetahs left on earth.
+
+Citations: [p3-c0]",True,True,True
+What animal is unique to Australia?,kangaroo,"The animal unique to Australia is the Kangaroo.
+
+Citations: [p1-c0]",True,True,True
+What is the bird of paradise known for?,bird of paradise,"The bird of paradise is known for its very fancy and colorful feathers and the fact that many of the males dance for females.
+
+Citations: [p2-c0]",True,True,True

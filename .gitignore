@@ -12,3 +12,8 @@ logs/
 
 # OS junk
 .DS_Store
+
+
+#git add .
+#git commit -m "Clear message about what changed"
+#git push

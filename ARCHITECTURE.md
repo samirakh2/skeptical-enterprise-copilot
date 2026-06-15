@@ -35,8 +35,6 @@ Main components:
 
 ## 3. Project Structure
 
-Decide on a clean folder layout so it’s extendable:
-
 ```text
 genai-doc-copilot/
   core/
@@ -362,3 +360,4 @@ Something like:
 > **Skeptical Enterprise Intelligence Copilot**
 > An auditable, risk-aware RAG system that answers questions from complex documents, provides citations, flags uncertainty, and logs every decision.
 
+checklist 
